@@ -427,9 +427,10 @@ The original notebook (`FranchiseOps_AI_Final.ipynb`) still works for demos: set
 
 **Infosys Internship 7.0 · Milestone 4 · Franchise AI**
 
-- Ayush Kumar Singh
+- Akshita Pator
 - Madhavi Devendra Katekhaye
-- Sidhesh Kumar
+- Mrunali Karmore
 - Varsha Spoorthi Shree Narravula
 - Kaushik B
+- Shruti
 
